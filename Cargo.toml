@@ -1,0 +1,13 @@
+[package]
+name = "proxysniffer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pcap = "1.1"
+pnet_packet = "0.35"
+
+[dev-dependencies]
+tempfile = "3.8"
+pnet_base = "0.35"
+libc = "0.2"
